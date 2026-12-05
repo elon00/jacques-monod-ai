@@ -1,0 +1,7 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms jacques_monod_ai_curve_price_nonzero
+#print axioms jacques_monod_ai_unauthorized_disburse_rejected
+#print axioms jacques_monod_ai_over_reserve_disburse_rejected
+#print axioms jacques_monod_ai_disburse_conserves_reserve
+end LeanVerify
